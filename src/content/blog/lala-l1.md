@@ -1,8 +1,8 @@
 ---
-title: Lala L1-Lite Ablation: a 3.3M attack detector that matches 1.5 to 3B LLMs
+title: Lala L1-Lite Ablation: a 3.3M attack detector
 cover: Lala L1-Lite
 coverSub: Tiny models for spotting attacks on Linux hosts
-excerpt: Our first model reads a Linux host's event stream and flags attack steps. On our lab benchmark it matches or beats every small LLM we tried, and it runs on a CPU in seconds.
+excerpt: A 3.3M-parameter model that flags attack steps on Linux hosts. On our lab benchmark it matches or beats 1.5 to 3B LLMs and runs on a CPU.
 date: 2026-11-12
 author: LilaFold team
 tags: research, models, security
